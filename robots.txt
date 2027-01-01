@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a33633.github.io/lingque-android/sitemap.xml
